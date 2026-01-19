@@ -1,0 +1,97 @@
+header{
+    font-family: "Special Gothic Expanded One";
+    background-color: #424242;
+    color: #ffffff;
+}
+
+body {
+    font-family: "Special Gothic Expanded One";
+    margin: 20px;
+    background-color: #202020;
+    color: #ffffff;
+}
+
+main {
+    font-family: "Special Gothic Expanded One";
+    margin: 20px;
+    background-color: #303030;
+    color: #ffffff;
+}
+
+h1 {
+    margin: 5px;
+    font-family: "Special Gothic Expanded One";
+}
+
+h2 {
+    margin: 5px;
+    font-family: "Special Gothic Expanded One";
+}
+
+p {
+    font-family: "Special Gothic Expanded One";
+    margin: 20px;
+}
+
+footer {
+    font-family: "Special Gothic Expanded One";
+    margin: 20px;
+    background-color: #424242;
+    color: #ffffff;
+}
+
+table, th, td{
+    border: 1px solid #000;
+    border-collapse: collapse;
+    font-family: "Special Gothic Expanded One";
+}
+
+th, td {
+    padding: 10px;
+}
+
+thead {
+    background-color: rgb(4, 1, 202);
+    color: #ffffff;
+    font-family: "Special Gothic Expanded One";
+}
+
+.navbar {
+    font-family: "Special Gothic Expanded One";
+}
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(56, 56, 56);
+    overflow: hidden;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #555555;
+}
+
+.navbar li {
+    float: left;
+}
+
+.special-gothic-expanded-one-regular {
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+}
